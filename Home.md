@@ -1,0 +1,1 @@
+Here I will be posting info about all the math going behind the scenes for the economy and leveling systems of the bot.
