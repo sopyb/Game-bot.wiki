@@ -1,3 +1,5 @@
+XP will be earned thru playing games and completing achievements. (still at idea level at this moment)
+
 The formula by which the xp required is calculated is `(lvl-1)^3+5*(lvl^2)+25*lvl+101` (this formula might be adjusted in the future)
 
 [Excel sheet](https://docs.google.com/spreadsheets/d/1jBlDHxaOt8liyhh22Nx7Zq6KRXp_yt4gAD2HxE0mOUk/edit?usp=sharing)
