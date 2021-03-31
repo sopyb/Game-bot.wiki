@@ -4,7 +4,7 @@ The formula by which the xp required is calculated is `(lvl-1)^3+5*(lvl^2)+25*lv
 
 [Excel sheet](https://docs.google.com/spreadsheets/d/1jBlDHxaOt8liyhh22Nx7Zq6KRXp_yt4gAD2HxE0mOUk/edit?usp=sharing)
 
-| Level  |  XpRequired  |  XpTotal      |
+| Level  |  XpRequired  |TotalXpRequired|
 |-------:|-------------:|--------------:|
 |   0    |   100        |   -           |
 |   1    |   131        |   100         |
