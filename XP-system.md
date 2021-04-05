@@ -107,3 +107,12 @@ The formula by which the xp required is calculated is `(lvl-1)^3+5*(lvl^2)+25*lv
 |   98   |   963.244    |   23.351.783  |
 |   99   |   992.773    |   24.315.027  |
 |   100  |   1.022.900  |   25.307.800  |
+
+# 2048!
+The formula used to calculate the xp output uses:
+* time in minutes (rounded down)
+* highest block
+* end score
+* constant 500
+
+The formula is `time*3+score* log2 highestblock / 500`
