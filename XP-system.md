@@ -113,6 +113,6 @@ The formula used to calculate the xp output uses:
 * time in minutes (rounded down)
 * highest block
 * end score
-* constant 500
+* constant 400
 
-The formula is `time*3+score* log2 highestblock / 500`
+The formula is `time*3+score* log2 highestblock / 400` (subject to change)
