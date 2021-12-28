@@ -108,11 +108,21 @@ The formula by which the xp required is calculated is `(lvl-1)^3+5*(lvl^2)+25*lv
 |   99   |   992.773    |   24.315.027  |
 |   100  |   1.022.900  |   25.307.800  |
 
+# Time reward
+Based on time elapsed from the start of the game the end of it players will receive a set amount of xp.
+For each minute spent playing players will receive 10xp.
+
 # 2048!
 The formula used to calculate the xp output uses:
-* time in minutes (rounded down)
-* highest block
-* end score
-* constant 400
+* Highest tile achieved
+* Final score
+* Constants: 16 (2^4), 3
 
-The formula is `time*3+score* log2 highestblock / 400` (subject to change)
+The formula is `highest tile achieved/16 * 2^(final score digit count - 3)`
+
+#Minesweeper
+The formula used to calculate the xp output uses:
+* Tiles opened
+* Bombs flagged
+
+The formula is `49/tiles open*bombs flagged`
