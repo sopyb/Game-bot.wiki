@@ -120,7 +120,7 @@ The formula used to calculate the xp output uses:
 
 The formula is `highest tile achieved/16 * 2^(final score digit count - 3)`
 
-#Minesweeper
+# Minesweeper
 The formula used to calculate the xp output uses:
 * Tiles opened
 * Bombs flagged
