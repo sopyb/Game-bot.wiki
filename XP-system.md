@@ -124,6 +124,6 @@ The formula is `highest tile achieved/16 * 2^(final score digit count - 3)`
 The formula used to calculate the xp output uses:
 * Tiles opened
 * Bombs flagged
-* Constant: 5
+* Constants: 49(7*7 board size), 5
 
-The formula is `49/tiles open*bombs flagged * 5`
+The formula is `tiles open/49*bombs flagged * 5`
