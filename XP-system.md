@@ -120,6 +120,14 @@ The formula used to calculate the xp output uses:
 
 The formula is `highest tile achieved/16 * 2^(final score digit count - 3)`
 
+# Hangman
+The formula used to calculate the xp output uses:
+* Word length
+* Letters guessed
+* Constant: 0.7
+
+The formula is `Word length^0.7 * Letters guessed`
+
 # Minesweeper
 The formula used to calculate the xp output uses:
 * Tiles opened
